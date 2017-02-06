@@ -16,3 +16,8 @@
 ### 安装步骤：
 * npm install --global gulp
 * npm install --save-dev gulp
+
+
+## 安装sass编译
+### 安装步骤
+* npm install gulp-sass --save-dev
