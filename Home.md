@@ -20,4 +20,5 @@
 
 ## 安装sass
 ### 安装步骤
+* 编译器支持http://rubyinstaller.org/downloads/
 * npm install gulp-sass --save-dev
