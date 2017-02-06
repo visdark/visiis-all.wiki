@@ -17,8 +17,13 @@
 * npm install --global gulp
 * npm install --save-dev gulp
 
+## 安装ruby
+### 安装步骤
+* http://rubyinstaller.org/downloads/
 
 ## 安装sass
 ### 安装步骤
-* 编译器支持http://rubyinstaller.org/downloads/
 * npm install gulp-sass --save-dev
+
+
+
