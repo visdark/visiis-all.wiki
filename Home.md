@@ -22,6 +22,7 @@
 * http://rubyinstaller.org/downloads/
 * npm install --global ruby
 * npm install --save-dev ruby
+* gem list
 * gem install sass 
 
 ## 安装sass
