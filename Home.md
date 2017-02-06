@@ -54,5 +54,8 @@
 ### 安装动态模板传值
 * npm install --save-dev gulp-template
 
+### 安装JS压缩
+* npm install --save-dev gulp-uglify
+
 ## 安装浏览器测试支持
 npm install --save-dev browser-sync 
