@@ -33,5 +33,8 @@
 ### 安装css压缩
 * npm install --save-dev gulp-clean-css 
 
+### 安装Debug提示
+* npm install --save-dev gulp-debug
+
 
 
