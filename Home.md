@@ -29,14 +29,11 @@
 ### 安装步骤
 * npm install --save-dev babel-core babel-preset-es2015 
 * touch .babelrc
-`
 
-{
+
+`{
   "presets": ["es2015"]
-}
-
-
-`
+}`
 
 
 ## 安装gulp插件
