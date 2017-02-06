@@ -25,8 +25,9 @@
 * gem list
 * gem install sass 
 
-## 安装ES6
+## 安装Babel
 ### 安装步骤
+* npm install --save-dev babel-core babel-preset-es2015 
 
 
 ## 安装gulp插件
