@@ -17,3 +17,9 @@
 > （ps：这里-Xms最大值不能超过1024，否则webstorm将无法打开）
 
 > 最后重启即可。
+
+
+# ES6
+## 全局和局部赋值问题
+
+> .pipe(template({pkg: require('./package.json')}))
