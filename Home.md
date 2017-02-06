@@ -20,6 +20,7 @@
 ## 安装ruby
 ### 安装步骤
 * http://rubyinstaller.org/downloads/
+* gem install sass 
 
 ## 安装sass
 ### 安装步骤
