@@ -25,10 +25,13 @@
 * gem list
 * gem install sass 
 
-## 安装sass
-### 安装步骤
+## 安装gulp插件
+### 安装sass 
 * npm install --save-dev gulp-sass 
 * npm uninstall --save gulp-sass 
+
+### 安装css压缩
+* npm install --save-dev gulp-clean-css 
 
 
 
