@@ -48,5 +48,5 @@
 ### 安装Debug提示
 * npm install --save-dev gulp-debug
 
-
-
+## 安装浏览器测试支持
+npm install --save-dev browser-sync 
