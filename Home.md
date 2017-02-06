@@ -51,5 +51,8 @@
 ### 安装Debug提示
 * npm install --save-dev gulp-debug
 
+### 安装动态模板传值
+* npm install --save-dev gulp-template
+
 ## 安装浏览器测试支持
 npm install --save-dev browser-sync 
