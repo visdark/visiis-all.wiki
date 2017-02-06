@@ -9,3 +9,10 @@
 
 ### 国内优秀网站：
 * http://www.bootcss.com/
+
+
+# 开始构架框架结构
+## 安装gulp
+### 安装步骤
+* npm install --global gulp
+* npm install --save-dev gulp
