@@ -25,6 +25,10 @@
 * gem list
 * gem install sass 
 
+## 安装ES6
+### 安装步骤
+
+
 ## 安装gulp插件
 ### 安装sass 
 * npm install --save-dev gulp-sass 
