@@ -26,7 +26,7 @@
 
 ## 安装sass
 ### 安装步骤
-* npm install gulp-sass --save-dev
+* npm install --save-dev gulp-sass 
 
 
 
