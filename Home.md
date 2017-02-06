@@ -20,6 +20,8 @@
 ## 安装ruby
 ### 安装步骤
 * http://rubyinstaller.org/downloads/
+* npm install --global ruby
+* npm install --save-dev ruby
 * gem install sass 
 
 ## 安装sass
