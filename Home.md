@@ -27,6 +27,7 @@
 
 ## 安装Babel
 ### 安装步骤
+* npm install --global babel-cli
 * npm install --save-dev babel-core babel-preset-es2015 
 * touch .babelrc
 
