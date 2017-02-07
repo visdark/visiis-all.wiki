@@ -3,3 +3,4 @@
 ## 结构框架
 ### WEUI
 
+npm install --save weui
