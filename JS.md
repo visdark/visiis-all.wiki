@@ -2,3 +2,9 @@
 
 ## 浏览器缩放JS适应手机屏幕
 ### flexible.js
+
+## 主框架
+### vuejs
+https://github.com/vuejs/vue
+### zeptojs
+https://github.com/madrobby/zepto/
