@@ -57,5 +57,8 @@
 ### 安装JS压缩
 * npm install --save-dev gulp-uglify
 
+### 安装less支持
+* npm install --save-dev gulp-less
+
 ## 安装浏览器测试支持
 npm install --save-dev browser-sync 
