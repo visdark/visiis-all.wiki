@@ -8,3 +8,6 @@
 https://github.com/vuejs/vue
 ### zeptojs
 https://github.com/madrobby/zepto/
+
+## 插件
+### Swiper
