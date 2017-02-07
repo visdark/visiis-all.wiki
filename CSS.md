@@ -8,3 +8,7 @@
 * npm install -g gulp
 * npm install
 * gulp -ws
+
+### fontawesome图标库
+
+* http://fontawesome.io/
