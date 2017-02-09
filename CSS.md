@@ -14,3 +14,6 @@
 
 * http://fontawesome.io/
 * git clone https://github.com/FortAwesome/Font-Awesome.git
+
+### 图片优化部分
+
